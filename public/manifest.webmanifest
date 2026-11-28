@@ -1,0 +1,12 @@
+{
+  "name": "CMC - Cognitive Memory Care",
+  "short_name": "CMC",
+  "description": "Cognitive care, safety telemetry and clinical remote monitoring platform for elderly memory care",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF8F2",
+  "theme_color": "#3E6E9E",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
